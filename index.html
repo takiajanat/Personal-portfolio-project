@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takia Jannat</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+<!--Header Section--> 
+
+<header class="header">
+    <a href="#home" class="logo">Takia Jannat</a>
+
+    <i class='bx bx-menu' id="menu-icon"></i>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!--Home Section Code-->
+
+<section class="home" id="home">
+    <div class="home-img">
+        <img src="cv-images.jpg" alt="Profile Image">
+    </div>
+
+    <div class="home-content">
+        <h3>Hello, Myself</h3>
+        <h1>Takia Jannat</h1>
+        <h3> And I'm a <span class="multiple-text">Web Developer</span></h3>
+        <p>
+            Motivated Web Developer skilled in HTML, CSS, and JavaScript,
+            with a focus on building clean, responsive, and user-friendly websites.
+            A quick learner and problem solver, eager to contribute to a team and grow with modern web technologies.
+        </p>
+     <div class="social-icons">
+  <a href="#" class="social-media"><i class="bx bxl-linkedin"></i></a>
+  <a href="#" class="social-media"><i class="bx bxl-github"></i></a>
+  <a href="#" class="social-media"><i class="bx bxl-facebook"></i></a>
+  <a href="#" class="social-media"><i class="bx bxl-instagram"></i></a>
+</div>
+
+        <a href="#" class="btn">Download CV</a>
+    </div>
+</section>
+
+<!--About section-->
+
+<section class="about" id="about">
+  <div class="about-text">
+    <h2>About <span>Me</span></h2>
+    <h3>I'm a <span>Frontend Developer</span></h3>
+    <p>I enjoy turning ideas into clean and responsive websites using HTML, CSS, and JavaScript.</p>
+    <p class="about-more">I am always learning new things and improving my skills by building projects.</p>
+    <div class="about-tags">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span>
+    </div>
+    <button class="btn" id="readBtn">Read More</button>
+  </div>
+  <div class="about-img">
+    <img src="cv-images.jpg" alt="Takia Jannat">
+  </div>
+</section>
+
+<!--Services section-->
+
+<section class="services" id="services">
+  <h2>My <span>Services</span></h2>
+  <div class="service-list">
+
+    <div class="service-card">
+      <i class="bx bxl-html5"></i>
+      <h3>HTML</h3>
+      <p>Clean and well structured web pages.</p>
+      <p class="more">I use semantic tags, forms and tables to organise content properly.</p>
+      <button onclick="toggleCard(this)">Read More</button>
+    </div>
+
+    <div class="service-card">
+      <i class="bx bxl-css3"></i>
+      <h3>CSS</h3>
+      <p>Attractive and responsive designs.</p>
+      <p class="more">I use Flexbox, Grid and animations so pages look good on different screens.</p>
+      <button onclick="toggleCard(this)">Read More</button>
+    </div>
+
+    <div class="service-card">
+      <i class="bx bxl-javascript"></i>
+      <h3>JavaScript</h3>
+      <p>Interactive website features.</p>
+      <p class="more">I add menus, buttons, form checks and other dynamic effects.</p>
+      <button onclick="toggleCard(this)">Read More</button>
+    </div>
+
+  </div>
+</section>
+
+<!--skill code-->
+
+<section class="my-skills" id="skills">
+  <h2>My <span>Skills</span></h2>
+
+  <div class="skill-box">
+    <p><b><i class="bx bxl-html5"></i> HTML</b><em>80%</em></p>
+    <div class="bar"><div style="--level: 80%"></div></div>
+  </div>
+
+  <div class="skill-box">
+    <p><b><i class="bx bxl-css3"></i> CSS</b><em>70%</em></p>
+    <div class="bar"><div style="--level: 70%"></div></div>
+  </div>
+
+  <div class="skill-box">
+    <p><b><i class="bx bxl-javascript"></i> JavaScript</b><em>50%</em></p>
+    <div class="bar"><div style="--level: 50%"></div></div>
+  </div>
+</section>
+
+<!--contact section code-->
+
+<section class="contact" id="contact">
+  <h2>Contact <span>Me</span></h2>
+  <form id="contactForm">
+    <input type="text" id="cname" placeholder="Full Name" required>
+    <input type="email" id="cemail" placeholder="Email Address" required>
+    <input type="tel" id="cphone" placeholder="Phone Number">
+    <input type="text" id="csubject" placeholder="Email Subject" required>
+    <textarea id="cmessage" rows="8" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-icons">
+    <a href="#"><i class="bx bxl-linkedin"></i></a>
+    <a href="#"><i class="bx bxl-github"></i></a>
+    <a href="#"><i class="bx bxl-facebook"></i></a>
+    <a href="#"><i class="bx bxl-instagram"></i></a>
+  </div>
+  <p>&copy; 2026 Takia Jannat - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
